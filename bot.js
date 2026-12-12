@@ -40,8 +40,8 @@ const botsConfig = [
   },
   
   {
-    username: 'CPvP',
-    host: 'ispace-mc.play.hosting',         // <--- أيبي السيرفر الرابع
+    username: 'systemmmm',
+    host: 'nightfurymc.funserver.top',         // <--- أيبي السيرفر الرابع
     port: 25565
   },
   
