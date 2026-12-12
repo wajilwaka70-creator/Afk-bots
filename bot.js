@@ -40,7 +40,7 @@ const botsConfig = [
   },
   
   {
-    username: 'systemmmm',
+    username: 'systemmchilmm',
     host: 'nightfurymc.funserver.top',         // <--- أيبي السيرفر الرابع
     port: 25565
   },
