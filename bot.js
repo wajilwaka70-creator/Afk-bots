@@ -20,7 +20,7 @@ server.listen(PORT, () => {
 const botsConfig = [
   {
     username: 'NightFuryMC',
-    host: 'nightfurymc.play.hosting', // <--- أيبي السيرفر الأول
+    host: 'nightfurylobby.play.hosting', // <--- أيبي السيرفر الأول
     port: 25565
   },
   {
